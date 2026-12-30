@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
   "mlx==0.33.0; sys_platform == 'darwin'",
   "mlx-lm==0.31.3; sys_platform == 'darwin'",
-  "numpy==2.6.0",
+  "numpy==2.4.6",
   "huggingface-hub==2.8.0",
   "tokenizers==1.0.1; sys_platform != 'darwin'",
   "safetensors==0.8.0; sys_platform != 'darwin'",
